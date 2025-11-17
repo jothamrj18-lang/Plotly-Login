@@ -1,7 +1,9 @@
 
   # Interactive Login Flow
 
-  This is a code bundle for Interactive Login Flow. The original project is available at https://www.figma.com/design/GLfwnLlYXUupFnnoZT9jYS/Interactive-Login-Flow.
+Used a code bundle for Frontend - Interactive Login Flow. The original frontend part is available at https://www.figma.com/design/GLfwnLlYXUupFnnoZT9jYS/Interactive-Login-Flow.
+
+Used Firebase for Authentication.
 
   ## Running the code
 
